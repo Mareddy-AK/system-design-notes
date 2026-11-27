@@ -1,5 +1,4 @@
 # system-design-notes
-System Design Notes
 A growing collection of system design concepts, architectural patterns, and distributed systems learnings.
 
 Purpose
