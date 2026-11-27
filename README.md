@@ -1,38 +1,18 @@
-# system-design-notes
-A growing collection of system design concepts, architectural patterns, and distributed systems learnings.
+Hi, I'm Aikya 👋
+Engineering Leader | .NET Dev | AI Engineering Enthusiast
 
-Purpose
-This repository acts as my personal knowledge base for scalable software architecture and modern distributed systems.
+About Me
+12+ years in warehouse automation and AGV systems
+Leading software engineering teams
+Learning AI Engineering, System Design, and Cloud AI
+Interested in Distributed Systems, Event-Driven Architecture, and LLM Applications
+Current Focus
+DSA Mastery
+System Design
+AI Engineering
+Azure AI
+Tech Stack
+C# | .NET | SQL Server | Azure | Python | Docker | Kubernetes
 
-Topics
-Fundamentals
-Scalability
-Availability
-Reliability
-CAP Theorem
-Core Components
-Load Balancers
-Reverse Proxies
-Caching
-CDNs
-Message Queues
-Data Layer
-Replication
-Partitioning
-Sharding
-Consistency Models
-Distributed Systems
-Event-Driven Architecture
-CQRS
-Event Sourcing
-Saga Pattern
-Large Scale Design
-URL Shortener
-Ride Sharing Systems
-Notification Systems
-Chat Systems
-Repository Structure
-/docs /diagrams /case-studies
-
-Goal
-Develop practical architectural judgment and system design expertise.
+Connect
+LinkedIn:www.linkedin.com/in/aikya-mr
